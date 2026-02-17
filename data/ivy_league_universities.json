@@ -1,0 +1,68 @@
+{
+  "ivy_league_universities": [
+    {
+      "name": "Harvard University",
+      "city": "Cambridge",
+      "state": "Massachusetts",
+      "country": "USA",
+      "founded": 1636,
+      "student_population": 31000
+    },
+    {
+      "name": "Yale University",
+      "city": "New Haven",
+      "state": "Connecticut",
+      "country": "USA",
+      "founded": 1701,
+      "student_population": 14000
+    },
+    {
+      "name": "Princeton University",
+      "city": "Princeton",
+      "state": "New Jersey",
+      "country": "USA",
+      "founded": 1746,
+      "student_population": 8000
+    },
+    {
+      "name": "Columbia University",
+      "city": "New York",
+      "state": "New York",
+      "country": "USA",
+      "founded": 1754,
+      "student_population": 33000
+    },
+    {
+      "name": "University of Pennsylvania",
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "country": "USA",
+      "founded": 1740,
+      "student_population": 26000
+    },
+    {
+      "name": "Brown University",
+      "city": "Providence",
+      "state": "Rhode Island",
+      "country": "USA",
+      "founded": 1764,
+      "student_population": 10000
+    },
+    {
+      "name": "Dartmouth College",
+      "city": "Hanover",
+      "state": "New Hampshire",
+      "country": "USA",
+      "founded": 1769,
+      "student_population": 6700
+    },
+    {
+      "name": "Cornell University",
+      "city": "Ithaca",
+      "state": "New York",
+      "country": "USA",
+      "founded": 1865,
+      "student_population": 25000
+    }
+  ]
+}

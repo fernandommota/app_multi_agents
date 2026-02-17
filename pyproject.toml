@@ -1,0 +1,15 @@
+[project]
+name = "app-multi-agents"
+version = "0.1.0"
+description = "Multi-agent brewery analysis pipeline with LangGraph"
+requires-python = ">=3.13"
+dependencies = [
+    # Dependencies will be read from requirements.txt
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_metadata"
+
+[tool.setuptools]
+packages = ["app"]
