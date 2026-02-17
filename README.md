@@ -309,12 +309,56 @@ tail -f logs/app_main.log
 
 ---
 
-## Development
+## Testing
 
-### Running Tests
+### Running Unit Tests
+
+The project includes unit tests for core components (models and local tools).
 
 ```bash
-# Test individual agents
+# Run all tests
+pytest
+
+# Run with verbose output
+pytest -v
+
+# Run specific test file
+pytest tests/test_models.py
+
+# Run with coverage report
+pytest --cov=app --cov-report=html
+
+# Run tests for a specific class
+pytest tests/test_models.py::TestGraphState -v
+```
+
+### Test Coverage
+
+Current test coverage (Opção 1 - Testes Mínimos):
+- ✅ **Pydantic Models** (`GraphState`, `RankedCity`, `Brewery`, `FlavorDetail`)
+  - Field validation
+  - Constraint enforcement (market_share 0-1, non-negative values)
+  - Edge cases (zero values, empty lists)
+
+- ✅ **SearchLocalTool**
+  - JSON data loading
+  - City extraction
+  - Data caching behavior
+  - Data integrity checks
+
+**Test files**:
+- [tests/test_models.py](tests/test_models.py) - Pydantic model validation tests
+- [tests/test_tools_local.py](tests/test_tools_local.py) - SearchLocalTool tests
+- [tests/conftest.py](tests/conftest.py) - Shared fixtures
+
+---
+
+## Development
+
+### Manual Agent Testing
+
+```bash
+# Test individual agents manually
 python -c "
 from app.agents.state import GraphState
 from app.agents.nodes import city_search_agent
