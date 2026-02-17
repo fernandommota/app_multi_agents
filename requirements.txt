@@ -84,3 +84,5 @@ websockets==16.0
 zipp==3.23.0
 langgraph==0.2.56
 langchain-core==0.3.28
+pytest==8.3.5
+pytest-cov==6.0.0
